@@ -13,6 +13,10 @@
 
 <img src="docs/assets/write.png" alt="Adroit: the script brief" width="100%">
 
+> **Want the full code?** [Message me on LinkedIn](https://www.linkedin.com/in/sooraj-ram-4a206a162), more than happy to share it.<br>
+> I'd rather teach people than feed bots that copy code in bulk, some of it to train AI, and credit no one.<br>
+> So this came through my gateway: the idea is open to everyone, the code goes person to person.
+
 ## What is this
 
 You give it a brand, a platform and a goal. It writes a full ad script, second by second: what we see, the shot, the words,
